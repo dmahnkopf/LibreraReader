@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Wifi مزامنة فقط</string>
    <string name="sync_google_drive">مزامنة (محرك جوجل)</string>
    <string name="webdav_password_hint">Nextcloud: اترك كلمة المرور فارغة لتسجيل الدخول عبر المتصفح.</string>
+   <string name="kosync_continue">توقف %1$s في هذا الكتاب عند %2$s. هل تريد المتابعة من هناك؟</string>
+   <string name="kosync_rejected">يرفض الخادم تسجيل الدخول. يرجى تسجيل الدخول مرة أخرى.</string>
+   <string name="kosync_hint">عنوان خادم مزامنة KOReader. ‏Komga: https://…/koreader مع مفتاح API كاسم مستخدم وبدون كلمة مرور.</string>
    <string name="single_tap_to_select_text">بنقرة واحدة لتحديد النص</string>
    <string name="sync_book">مزامنة كتاب</string>
    <string name="remove_from_cloud">إزالة من السحابة</string>

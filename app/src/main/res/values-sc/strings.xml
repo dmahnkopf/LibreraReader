@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Sincroniza petzi cun su WiFi</string>
    <string name="sync_google_drive">Sincronizatzione (Google Drive)</string>
    <string name="webdav_password_hint">Nextcloud: lassa sa crae bòida pro intrare cun su navigadore.</string>
+   <string name="kosync_continue">%1$s at lassadu custu libru a %2$s. Sighire dae in cue?</string>
+   <string name="kosync_rejected">Su serbidore refudat s\'intrada. Torra a intrare.</string>
+   <string name="kosync_hint">Indiritzu de unu serbidore de sincronizatzione KOReader. Komga: https://…/koreader, cun una crae API comente nùmene de utente e sena crae de intrada.</string>
    <string name="single_tap_to_select_text">Seletzione a unu tocu ebbia</string>
    <string name="sync_book">Sincroniza</string>
    <string name="remove_from_cloud">Boga dae sa nue</string>

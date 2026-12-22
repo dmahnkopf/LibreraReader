@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Yalnızca wifi senkronizasyonu</string>
    <string name="sync_google_drive">Senkronizasyon (Google drive)</string>
    <string name="webdav_password_hint">Nextcloud: tarayıcıda oturum açmak için parolayı boş bırakın.</string>
+   <string name="kosync_continue">%1$s bu kitabı %2$s konumunda bıraktı. Oradan devam edilsin mi?</string>
+   <string name="kosync_rejected">Sunucu oturum açmayı reddediyor. Lütfen yeniden oturum açın.</string>
+   <string name="kosync_hint">Bir KOReader eşitleme sunucusunun adresi. Komga: https://…/koreader, kullanıcı adı olarak API anahtarı ve parolasız.</string>
    <string name="single_tap_to_select_text">Metni seçmek için tek dokunuşla</string>
    <string name="sync_book">Bir kitabı senkronize et</string>
    <string name="remove_from_cloud">Buluttan kaldır</string>

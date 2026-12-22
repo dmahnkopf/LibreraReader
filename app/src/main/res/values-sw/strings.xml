@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Kusawazisha wifi tu</string>
    <string name="sync_google_drive">Kusawazisha (Google drive)</string>
    <string name="webdav_password_hint">Nextcloud: acha nenosiri wazi ili uingie kupitia kivinjari.</string>
+   <string name="kosync_continue">%1$s kiliacha kitabu hiki kwenye %2$s. Uendelee hapo?</string>
+   <string name="kosync_rejected">Seva inakataa kuingia. Tafadhali ingia tena.</string>
+   <string name="kosync_hint">Anwani ya seva ya usawazishaji ya KOReader. Komga: https://…/koreader, na ufunguo wa API kama jina la mtumiaji bila nenosiri.</string>
    <string name="single_tap_to_select_text">Bomba moja ili kuchagua maandishi</string>
    <string name="sync_book">Kusawazisha kitabu</string>
    <string name="remove_from_cloud">Ondoa kutoka wingu</string>

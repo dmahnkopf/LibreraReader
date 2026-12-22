@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">فقط همگام سازی فای</string>
    <string name="sync_google_drive">همگام سازی (درایو گوگل)</string>
    <string name="webdav_password_hint">Nextcloud: برای ورود از طریق مرورگر، گذرواژه را خالی بگذارید.</string>
+   <string name="kosync_continue">%1$s این کتاب را در %2$s متوقف کرده است. از آنجا ادامه می‌دهید؟</string>
+   <string name="kosync_rejected">سرور ورود را رد می‌کند. لطفاً دوباره وارد شوید.</string>
+   <string name="kosync_hint">نشانی سرور همگام‌سازی KOReader. ‏Komga: https://…/koreader با کلید API به‌عنوان نام کاربری و بدون گذرواژه.</string>
    <string name="single_tap_to_select_text">تک متن را انتخاب کنید تا متن انتخاب شود</string>
    <string name="sync_book">همگام سازی یک کتاب</string>
    <string name="remove_from_cloud">حذف از فضای ابری</string>

@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Sincronitza només amb Wi-Fi</string>
    <string name="sync_google_drive">Sincronitza (Google Drive)</string>
    <string name="webdav_password_hint">Nextcloud: deixeu la contrasenya buida per iniciar la sessió des del navegador.</string>
+   <string name="kosync_continue">%1$s ha deixat aquest llibre a %2$s. Voleu continuar des d\'allà?</string>
+   <string name="kosync_rejected">El servidor rebutja l\'inici de sessió. Torneu a iniciar la sessió.</string>
+   <string name="kosync_hint">Adreça d\'un servidor de sincronització de KOReader. Komga: https://…/koreader, amb una clau API com a nom d\'usuari i sense contrasenya.</string>
    <string name="single_tap_to_select_text">Selecciona el text amb un sol toc</string>
    <string name="sync_book">Sincronitza</string>
    <string name="remove_from_cloud">Elimina del núvol</string>

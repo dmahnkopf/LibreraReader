@@ -86,6 +86,7 @@ import com.foobnix.android.utils.Views;
 import com.foobnix.dao2.FileMeta;
 import com.foobnix.drive.GFile;
 import com.foobnix.drive.webdav.WebDavAccount;
+import com.foobnix.drive.kosync.KosyncDialog;
 import com.foobnix.drive.webdav.WebDavDialog;
 import com.foobnix.drive.GoogleAuth;
 import com.foobnix.ext.CacheZipUtils;
@@ -415,6 +416,8 @@ public class PrefFragment2 extends UIFragment {
                 ((MainTabs2) getActivity()).updatePullToRefresh();
             }
         });
+
+        KosyncDialog.bind(getActivity(), inflate.findViewById(R.id.isKosync), inflate.findViewById(R.id.kosyncAccount));
 
         inflate.findViewById(R.id.isEnableSyncSettings)
                .setOnClickListener(v -> {

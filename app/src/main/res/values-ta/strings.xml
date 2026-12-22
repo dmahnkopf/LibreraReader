@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">வைஃபை மூலம் மட்டுமே ஒத்திசைக்கவும்</string>
    <string name="sync_google_drive">ஒத்திசைவு (கூகிள் இயக்ககம்)</string>
    <string name="webdav_password_hint">Nextcloud: உலாவி வழியாக உள்நுழைய கடவுச்சொல்லை காலியாக விடவும்.</string>
+   <string name="kosync_continue">%1$s இந்தப் புத்தகத்தை %2$s இல் நிறுத்தியது. அங்கிருந்து தொடரவா?</string>
+   <string name="kosync_rejected">சேவையகம் உள்நுழைவை நிராகரிக்கிறது. மீண்டும் உள்நுழையவும்.</string>
+   <string name="kosync_hint">KOReader ஒத்திசைவு சேவையகத்தின் முகவரி. Komga: https://…/koreader, பயனர் பெயராக API விசை, கடவுச்சொல் இல்லாமல்.</string>
    <string name="single_tap_to_select_text">ஒற்றை-தட்டு தேர்வு</string>
    <string name="sync_book">ஒத்திசைவு</string>
    <string name="remove_from_cloud">மேகக்கணியிலிருந்து அகற்று</string>

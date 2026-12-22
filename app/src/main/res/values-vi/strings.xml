@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Chỉ đồng bộ wifi</string>
    <string name="sync_google_drive">Đồng bộ hóa (ổ đĩa google)</string>
    <string name="webdav_password_hint">Nextcloud: để trống mật khẩu để đăng nhập qua trình duyệt.</string>
+   <string name="kosync_continue">%1$s đã dừng cuốn sách này ở %2$s. Tiếp tục từ đó?</string>
+   <string name="kosync_rejected">Máy chủ từ chối đăng nhập. Vui lòng đăng nhập lại.</string>
+   <string name="kosync_hint">Địa chỉ của máy chủ đồng bộ KOReader. Komga: https://…/koreader, dùng khóa API làm tên người dùng và không cần mật khẩu.</string>
    <string name="single_tap_to_select_text">Nhấn một lần để chọn văn bản</string>
    <string name="sync_book">Đồng bộ một cuốn sách</string>
    <string name="remove_from_cloud">Xóa khỏi đám mây</string>

@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">僅WiFi同步</string>
    <string name="sync_google_drive">同步谷歌雲端硬盤</string>
    <string name="webdav_password_hint">Nextcloud：密碼留空即可在瀏覽器中登入。</string>
+   <string name="kosync_continue">%1$s 將本書讀到 %2$s。要從那裡繼續嗎？</string>
+   <string name="kosync_rejected">伺服器拒絕登入。請重新登入。</string>
+   <string name="kosync_hint">KOReader 同步伺服器的位址。Komga：https://…/koreader，以 API 金鑰作為使用者名稱，不需密碼。</string>
    <string name="single_tap_to_select_text">單擊選擇文本</string>
    <string name="sync_book">同步書籍</string>
    <string name="remove_from_cloud">從雲端移除</string>

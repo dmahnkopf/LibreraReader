@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Συγχρονισμός μόνο μέσω Wi-Fi</string>
    <string name="sync_google_drive">Συγχρονισμός (Google drive)</string>
    <string name="webdav_password_hint">Nextcloud: αφήστε τον κωδικό κενό για να συνδεθείτε μέσω του προγράμματος περιήγησης.</string>
+   <string name="kosync_continue">%1$s: αυτό το βιβλίο σταμάτησε στο %2$s. Συνέχεια από εκεί;</string>
+   <string name="kosync_rejected">Ο διακομιστής απορρίπτει τη σύνδεση. Συνδεθείτε ξανά.</string>
+   <string name="kosync_hint">Διεύθυνση διακομιστή συγχρονισμού KOReader. Komga: https://…/koreader, με κλειδί API ως όνομα χρήστη και χωρίς κωδικό πρόσβασης.</string>
    <string name="single_tap_to_select_text">Επιλογή με ένα πάτημα</string>
    <string name="sync_book">Συγχρονισμός</string>
    <string name="remove_from_cloud">Αφαίρεση από το cloud</string>

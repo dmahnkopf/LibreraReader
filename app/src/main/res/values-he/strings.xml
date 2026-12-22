@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">סינכרון וואי-פיי בלבד - -</string>
    <string name="sync_google_drive">סנכרון (דרייב גוגל)</string>
    <string name="webdav_password_hint">Nextcloud: השאירו את הסיסמה ריקה כדי להתחבר דרך הדפדפן.</string>
+   <string name="kosync_continue">%1$s עצר את הספר הזה ב-%2$s. להמשיך משם?</string>
+   <string name="kosync_rejected">השרת דוחה את הכניסה. יש להיכנס שוב.</string>
+   <string name="kosync_hint">כתובת של שרת סנכרון KOReader. ‏Komga: https://…/koreader עם מפתח API כשם משתמש וללא סיסמה.</string>
    <string name="single_tap_to_select_text">הקש אחת כדי לבחור טקסט</string>
    <string name="sync_book">לסנכרן ספר</string>
    <string name="remove_from_cloud">הסר מהענן</string>

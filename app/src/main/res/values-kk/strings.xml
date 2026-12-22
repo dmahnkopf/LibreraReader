@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Тек Wi-Fi синхрондалуы</string>
    <string name="sync_google_drive">Синхрондау (Google drive)</string>
    <string name="webdav_password_hint">Nextcloud: браузер арқылы кіру үшін құпиясөзді бос қалдырыңыз.</string>
+   <string name="kosync_continue">%1$s бұл кітапты %2$s тұсында тоқтатқан. Сол жерден жалғастыру керек пе?</string>
+   <string name="kosync_rejected">Сервер кіруді қабылдамады. Қайтадан кіріңіз.</string>
+   <string name="kosync_hint">KOReader синхрондау серверінің мекенжайы. Komga: https://…/koreader, пайдаланушы аты ретінде API кілті, құпиясөзсіз.</string>
    <string name="single_tap_to_select_text">Мәтінді таңдау үшін бір рет түртіңіз</string>
    <string name="sync_book">Кітапты синхрондау</string>
    <string name="remove_from_cloud">Бұлттан жою</string>

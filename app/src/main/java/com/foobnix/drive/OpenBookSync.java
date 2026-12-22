@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.widget.Toast;
 
 import com.foobnix.android.utils.LOG;
+import com.foobnix.drive.kosync.KosyncReader;
 import com.foobnix.model.AppSP;
 import com.foobnix.pdf.info.R;
 import com.foobnix.pdf.info.wrapper.DocumentController;
@@ -42,11 +43,14 @@ public class OpenBookSync {
 
     private final Activity activity;
     private final ControllerSource controller;
+    /** The same through a KOReader sync server, which is an account of its own. */
+    private final KosyncReader kosync;
     private boolean listening;
 
     public OpenBookSync(Activity activity, ControllerSource controller) {
         this.activity = activity;
         this.controller = controller;
+        this.kosync = new KosyncReader(activity, controller);
     }
 
     private static boolean syncOn(Activity a) {
@@ -55,6 +59,7 @@ public class OpenBookSync {
 
     /** The reader came to the front: fetch what other devices read meanwhile. */
     public void onResume() {
+        kosync.onResume();
         if (!syncOn(activity)) {
             return;
         }
@@ -64,6 +69,7 @@ public class OpenBookSync {
 
     /** The reader went away: its own sync (onPause) carries the place up; nothing to watch. */
     public void onPause() {
+        kosync.onPause();
         if (listening) {
             EventBus.getDefault().unregister(this);
             listening = false;

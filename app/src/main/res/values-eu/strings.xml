@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Sinkronizatu bakarrik Wifirekin</string>
    <string name="sync_google_drive">Sinkronizatu (Google Drive)</string>
    <string name="webdav_password_hint">Nextcloud: utzi pasahitza hutsik nabigatzailean saioa hasteko.</string>
+   <string name="kosync_continue">%1$s gailuak %2$s puntuan utzi du liburu hau. Hortik jarraitu?</string>
+   <string name="kosync_rejected">Zerbitzariak saio-hasiera baztertu du. Hasi saioa berriro.</string>
+   <string name="kosync_hint">KOReader sinkronizazio-zerbitzari baten helbidea. Komga: https://…/koreader, API gako bat erabiltzaile-izen gisa eta pasahitzik gabe.</string>
    <string name="single_tap_to_select_text">Ukitu bat testua hautatzeko</string>
    <string name="sync_book">Sinkronizatu liburu bat</string>
    <string name="remove_from_cloud">Kendu hodeitik</string>

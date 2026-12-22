@@ -586,6 +586,9 @@
    <string name="wifi_sync_only">Sync over Wi-Fi only</string>
    <string name="sync_google_drive">Sync (Google Drive)</string>
    <string name="webdav_password_hint">Nextcloud: leave the password empty to sign in through the browser.</string>
+   <string name="kosync_continue">%1$s stopped this book at %2$s. Continue there?</string>
+   <string name="kosync_rejected">The server rejects the sign-in. Please sign in again.</string>
+   <string name="kosync_hint">Address of a KOReader sync server. Komga: https://…/koreader, with an API key as user name and without a password.</string>
    <string name="single_tap_to_select_text">Single-tap selection</string>
    <string name="sync_book">Sync</string>
    <string name="remove_from_cloud">Remove from cloud</string>

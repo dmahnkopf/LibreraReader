@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Wifi sync เท่านั้น</string>
    <string name="sync_google_drive">ซิงค์ (Google ไดรฟ์)</string>
    <string name="webdav_password_hint">Nextcloud: เว้นรหัสผ่านว่างไว้เพื่อลงชื่อเข้าใช้ผ่านเบราว์เซอร์</string>
+   <string name="kosync_continue">%1$s หยุดอ่านหนังสือเล่มนี้ที่ %2$s ต้องการอ่านต่อจากตรงนั้นหรือไม่</string>
+   <string name="kosync_rejected">เซิร์ฟเวอร์ปฏิเสธการลงชื่อเข้าใช้ โปรดลงชื่อเข้าใช้อีกครั้ง</string>
+   <string name="kosync_hint">ที่อยู่ของเซิร์ฟเวอร์ซิงค์ KOReader สำหรับ Komga: https://…/koreader โดยใช้คีย์ API เป็นชื่อผู้ใช้และไม่ต้องใส่รหัสผ่าน</string>
    <string name="single_tap_to_select_text">แตะครั้งเดียวเพื่อเลือกข้อความ</string>
    <string name="sync_book">ซิงค์หนังสือ</string>
    <string name="remove_from_cloud">ลบออกจากคลาวด์</string>

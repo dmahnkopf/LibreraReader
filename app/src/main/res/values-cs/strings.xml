@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Synchronizace pouze přes WiFi</string>
    <string name="sync_google_drive">Synchronizace (Disk Google)</string>
    <string name="webdav_password_hint">Nextcloud: nechte heslo prázdné a přihlaste se v prohlížeči.</string>
+   <string name="kosync_continue">%1$s: tato kniha skončila na %2$s. Pokračovat odtud?</string>
+   <string name="kosync_rejected">Server odmítá přihlášení. Přihlaste se prosím znovu.</string>
+   <string name="kosync_hint">Adresa synchronizačního serveru KOReader. Komga: https://…/koreader, s klíčem API jako uživatelským jménem a bez hesla.</string>
    <string name="single_tap_to_select_text">Vybrat text jedním klepnutím</string>
    <string name="sync_book">Synchronizovat</string>
    <string name="remove_from_cloud">Odebrat z cloudu</string>

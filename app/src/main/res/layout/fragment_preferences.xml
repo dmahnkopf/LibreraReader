@@ -1846,6 +1846,22 @@
                     android:layout_height="wrap_content"
                     android:text="@string/pull_to_start_sync" />
 
+                <!-- A KOReader sync server: positions only, beside the account above. A product name,
+                     the same in every language. -->
+                <CheckBox
+                    android:id="@+id/isKosync"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="KOReader (kosync)" />
+
+                <TextView
+                    android:id="@+id/kosyncAccount"
+                    style="@style/textLink"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="5dip"
+                    android:text="@string/sign_in" />
+
             </LinearLayout>
 
             <TextView

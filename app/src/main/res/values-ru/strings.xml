@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Синхронизировать только по Wi-Fi</string>
    <string name="sync_google_drive">Синхронизация (Google Drive)</string>
    <string name="webdav_password_hint">Nextcloud: оставьте пароль пустым, чтобы войти через браузер.</string>
+   <string name="kosync_continue">%1$s: эта книга остановлена на %2$s. Продолжить оттуда?</string>
+   <string name="kosync_rejected">Сервер отклоняет вход. Войдите ещё раз.</string>
+   <string name="kosync_hint">Адрес сервера синхронизации KOReader. Komga: https://…/koreader, ключ API в качестве имени пользователя, без пароля.</string>
    <string name="single_tap_to_select_text">Выделять текст коротким тапом вместо длинного</string>
    <string name="sync_book">Синхронизировать книгу</string>
    <string name="remove_from_cloud">Удалить из облака</string>

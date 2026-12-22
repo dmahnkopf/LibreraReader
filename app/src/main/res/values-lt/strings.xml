@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">„wifi“ sinchronizavimas</string>
    <string name="sync_google_drive">Sinchronizuoti („Google“ diskas)</string>
    <string name="webdav_password_hint">Nextcloud: palikite slaptažodį tuščią, kad prisijungtumėte naršyklėje.</string>
+   <string name="kosync_continue">%1$s: ši knyga baigta skaityti ties %2$s. Tęsti nuo ten?</string>
+   <string name="kosync_rejected">Serveris atmeta prisijungimą. Prisijunkite dar kartą.</string>
+   <string name="kosync_hint">KOReader sinchronizavimo serverio adresas. Komga: https://…/koreader, API raktas kaip naudotojo vardas, be slaptažodžio.</string>
    <string name="single_tap_to_select_text">Vienu bakstelėjimu pasirinkite tekstą</string>
    <string name="sync_book">Sinchronizuoti knygą</string>
    <string name="remove_from_cloud">Pašalinti iš debesies</string>

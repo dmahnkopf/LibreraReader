@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Sync thar wifi amháin</string>
    <string name="sync_google_drive">Info (tiomáint google)</string>
    <string name="webdav_password_hint">Nextcloud: fág an focal faire folamh chun síniú isteach tríd an mbrabhsálaí.</string>
+   <string name="kosync_continue">Stop %1$s an leabhar seo ag %2$s. Lean ar aghaidh ansin?</string>
+   <string name="kosync_rejected">Diúltaíonn an freastalaí don síniú isteach. Sínigh isteach arís.</string>
+   <string name="kosync_hint">Seoladh freastalaí sioncronaithe KOReader. Komga: https://…/koreader, le heochair API mar ainm úsáideora agus gan phasfhocal.</string>
    <string name="single_tap_to_select_text">Roghnú aon sconna</string>
    <string name="sync_book">Sioncrónaigh</string>
    <string name="remove_from_cloud">Bain den scamall</string>

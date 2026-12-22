@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Synkronoi vain Wifi-yhteydellä</string>
    <string name="sync_google_drive">Synkronoi (Google Drive)</string>
    <string name="webdav_password_hint">Nextcloud: jätä salasana tyhjäksi kirjautuaksesi selaimessa.</string>
+   <string name="kosync_continue">%1$s: tämä kirja jäi kohtaan %2$s. Jatketaanko siitä?</string>
+   <string name="kosync_rejected">Palvelin hylkää kirjautumisen. Kirjaudu uudelleen.</string>
+   <string name="kosync_hint">KOReader-synkronointipalvelimen osoite. Komga: https://…/koreader, käyttäjänimenä API-avain, ilman salasanaa.</string>
    <string name="single_tap_to_select_text">Valitse teksti yhdellä napautuksella</string>
    <string name="sync_book">Synkronoi</string>
    <string name="remove_from_cloud">Poista pilvestä</string>

@@ -584,6 +584,9 @@
    <string name="wifi_sync_only">Synchroniseer alleen met wifi</string>
    <string name="sync_google_drive">Synchroniseer met google drive</string>
    <string name="webdav_password_hint">Nextcloud: laat het wachtwoord leeg om in te loggen via de browser.</string>
+   <string name="kosync_continue">%1$s is in dit boek gestopt bij %2$s. Daar verdergaan?</string>
+   <string name="kosync_rejected">De server weigert de aanmelding. Meld u opnieuw aan.</string>
+   <string name="kosync_hint">Adres van een KOReader-synchronisatieserver. Komga: https://…/koreader, met een API-sleutel als gebruikersnaam en zonder wachtwoord.</string>
    <string name="single_tap_to_select_text">Tik één keer om tekst te selecteren</string>
    <string name="sync_book">Een boek synchroniseren</string>
    <string name="remove_from_cloud">Uit de cloud verwijderen</string>
